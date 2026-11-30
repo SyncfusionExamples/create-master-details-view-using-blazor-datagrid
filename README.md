@@ -30,14 +30,19 @@ This project provides a complete example of implementing a master-details relati
 
 **Visual Studio Code**:
 
-* Checkout this project to a location in your disk.
+* Clone or download this repository.
 * Open the repository folder in Visual Studio Code.
 * Open the integrated terminal.
-* Navigate to the repository root.
+* Ensure that you are in the repository root directory where the `Master-Detail-Grid.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
-cd create-master-details-view-using-blazor-datagrid
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
